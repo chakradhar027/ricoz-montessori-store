@@ -1,0 +1,105 @@
+import { AgeGroup, Category } from "@/types/product";
+
+export const AGE_GROUPS: AgeGroup[] = [
+  {
+    id: "0-6m",
+    label: "0–6 Months",
+    tagline: "Sensory & Visual Awakening",
+    recommendedDescription: "High-contrast grasp rings, organic rattles and natural smooth wooden clutching beads.",
+    accentBg: "bg-[#F3EFE6]",
+  },
+  {
+    id: "6-12m",
+    label: "6–12 Months",
+    tagline: "Motor Milestones & Grasping",
+    recommendedDescription: "Rolling cylinders, two-hand transfer discs, push-along organic animals and grasp toys.",
+    accentBg: "bg-[#EAF0E8]",
+  },
+  {
+    id: "1-2y",
+    label: "1–2 Years",
+    tagline: "Stacking, Sorting & Cause-Effect",
+    recommendedDescription: "First shape sorters, vertical ring stackers, object permanence boxes and pull carts.",
+    accentBg: "bg-[#F7EFE9]",
+  },
+  {
+    id: "2-3y",
+    label: "2–3 Years",
+    tagline: "Fine Motor & Spatial Reasoning",
+    recommendedDescription: "Fraction stacking boards, threading beads, balancing arches and nesting barrels.",
+    accentBg: "bg-[#EAEFF2]",
+  },
+  {
+    id: "3-4y",
+    label: "3–4 Years",
+    tagline: "Imagination, STEM & Pretend Play",
+    recommendedDescription: "Wooden building blocks, pretend kitchen utensils, modular roadways and animal silhouettes.",
+    accentBg: "bg-[#F5F2EB]",
+  },
+  {
+    id: "4-6y",
+    label: "4–6 Years",
+    tagline: "Complex Problem Solving & Strategy",
+    recommendedDescription: "Tangram puzzles, geometric mosaics, marble tree runs and architectural unit blocks.",
+    accentBg: "bg-[#E9EDE7]",
+  },
+];
+
+export const CATEGORIES: Category[] = [
+  {
+    id: "building-stacking",
+    name: "Building & Stacking",
+    slug: "building-stacking",
+    description: "Solid hardwood architectural blocks, rainbow arches, and sensory stacking towers.",
+    itemCount: 4,
+    imageUrl: "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=800&q=80",
+  },
+  {
+    id: "montessori-learning",
+    name: "Montessori Learning",
+    slug: "montessori-learning",
+    description: "Pedagogical materials designed for self-correcting exploration and natural discovery.",
+    itemCount: 3,
+    imageUrl: "https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=800&q=80",
+  },
+  {
+    id: "shape-sorters",
+    name: "Shape Sorters",
+    slug: "shape-sorters",
+    description: "Classic geometric sorting boxes that refine visual perception and spatial accuracy.",
+    itemCount: 2,
+    imageUrl: "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=800&q=80",
+  },
+  {
+    id: "wooden-puzzles",
+    name: "Wooden Puzzles",
+    slug: "wooden-puzzles",
+    description: "Knobbed jigsaw trays, geometric tangrams, and tactile fraction boards.",
+    itemCount: 3,
+    imageUrl: "https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&w=800&q=80",
+  },
+  {
+    id: "fine-motor",
+    name: "Fine Motor Skills",
+    slug: "fine-motor",
+    description: "Lacing beads, threading fruit, wooden tweezers, and hand-eye dexterity aids.",
+    itemCount: 3,
+    imageUrl: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=800&q=80",
+  },
+  {
+    id: "pretend-play",
+    name: "Pretend Play",
+    slug: "pretend-play",
+    description: "Open-ended wooden animal figures, miniature culinary tools, and heirloom vehicles.",
+    itemCount: 2,
+    imageUrl: "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=800&q=80",
+  },
+  {
+    id: "sensory-grasping",
+    name: "Sensory & Grasping",
+    slug: "sensory-grasping",
+    description: "Organic clutches, chime bells, textured rattles, and smooth teething rollers.",
+    itemCount: 2,
+    imageUrl: "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=800&q=80",
+  },
+];
