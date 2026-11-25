@@ -93,8 +93,9 @@ export default function CartPage() {
             <div className="flex items-center gap-2 text-xs font-medium text-charcoal-800 mb-2">
               <Truck className="w-4 h-4 text-sage-600 shrink-0" />
               {isFreeShipping ? (
-                <span className="text-sage-700 font-semibold">
-                  🎉 Congratulations! Your order qualifies for FREE Express Delivery!
+                <span className="text-sage-700 font-semibold flex items-center gap-1.5">
+                  <Check className="w-4 h-4 text-sage-600 shrink-0" />
+                  <span>Congratulations! Your order qualifies for FREE Express Delivery!</span>
                 </span>
               ) : (
                 <span>
@@ -280,8 +281,14 @@ export default function CartPage() {
             </Link>
 
             <div className="text-[11px] text-center text-charcoal-900/60 space-y-1">
-              <p>🔒 256-Bit SSL Encrypted & Non-Toxic Safe Guarantee</p>
-              <p>📦 Ships within 24-48 hours via Blue Dart Express</p>
+              <p className="flex items-center justify-center gap-1.5">
+                <ShieldCheck className="w-3.5 h-3.5 text-sage-600" />
+                <span>256-Bit SSL Encrypted &amp; Non-Toxic Safe Guarantee</span>
+              </p>
+              <p className="flex items-center justify-center gap-1.5">
+                <Truck className="w-3.5 h-3.5 text-sage-600" />
+                <span>Ships within 24-48 hours via Blue Dart Express</span>
+              </p>
             </div>
           </div>
         </div>

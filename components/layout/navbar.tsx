@@ -174,7 +174,7 @@ export function Navbar() {
             {/* Search Trigger */}
             <button
               onClick={() => setSearchOpen(!searchOpen)}
-              className="p-2 rounded-full text-charcoal-900 hover:bg-cream-200 transition-colors"
+              className="p-2 rounded-full text-charcoal-900 hover:bg-cream-200 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sage-500"
               aria-label="Search toys"
             >
               <Search className="w-5 h-5" />
@@ -183,7 +183,7 @@ export function Navbar() {
             {/* Wishlist Icon */}
             <Link
               href="/wishlist"
-              className="relative p-2 rounded-full text-charcoal-900 hover:bg-cream-200 transition-colors hidden sm:flex"
+              className="relative p-2 rounded-full text-charcoal-900 hover:bg-cream-200 transition-colors hidden sm:flex focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sage-500"
               aria-label="View wishlist"
             >
               <Heart className="w-5 h-5" />
@@ -197,7 +197,7 @@ export function Navbar() {
             {/* Cart Icon */}
             <button
               onClick={openCart}
-              className="relative p-2 rounded-full text-charcoal-900 hover:bg-cream-200 transition-colors"
+              className="relative p-2 rounded-full text-charcoal-900 hover:bg-cream-200 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sage-500"
               aria-label="Open shopping cart"
             >
               <ShoppingBag className="w-5 h-5 text-charcoal-900" />
@@ -208,10 +208,10 @@ export function Navbar() {
               )}
             </button>
 
-            {/* Account Icon (Placeholder link) */}
+            {/* Customer Account */}
             <Link
               href="/account"
-              className="p-2 rounded-full text-charcoal-900 hover:bg-cream-200 transition-colors hidden md:flex"
+              className="p-2 rounded-full text-charcoal-900 hover:bg-cream-200 transition-colors hidden md:flex focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sage-500"
               aria-label="Customer account"
               title="Customer Account"
             >

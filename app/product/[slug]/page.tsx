@@ -217,8 +217,13 @@ export default function ProductDetailPage() {
                 </span>
               )}
             </div>
-            <p className="text-xs text-sage-700 font-medium">
-              Inclusive of all taxes • 🌿 Free Express Delivery on orders over ₹999
+            <p className="text-xs text-sage-700 font-medium flex items-center gap-1.5">
+              <span>Inclusive of all taxes</span>
+              <span>•</span>
+              <span className="flex items-center gap-1">
+                <Truck className="w-3.5 h-3.5 text-sage-600" />
+                <span>Free Express Delivery on orders over ₹999</span>
+              </span>
             </p>
           </div>
 
@@ -261,8 +266,9 @@ export default function ProductDetailPage() {
                     In Stock ({product.stockCount} available)
                   </span>
                 ) : product.stockStatus === "low_stock" ? (
-                  <span className="text-amber-600 font-semibold">
-                    ⚠️ Only {product.stockCount} left in stock!
+                  <span className="text-amber-600 font-semibold flex items-center gap-1">
+                    <span className="w-2 h-2 rounded-full bg-amber-500 animate-pulse" />
+                    Only {product.stockCount} left in stock!
                   </span>
                 ) : (
                   <span className="text-terracotta-500 font-semibold">Out of Stock</span>

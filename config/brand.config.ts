@@ -30,7 +30,7 @@ export const BRAND_CONFIG = {
   },
   announcement: {
     enabled: true,
-    message: "🌿 Special Launch Offer: Free Express Delivery on orders over ₹999 | Handcrafted with 100% Solid Neem Wood",
+    message: "Special Launch Offer: Free Express Delivery on orders over ₹999 | Handcrafted with 100% Solid Neem Wood",
   },
   disclaimer:
     "Disclaimer: 'WOOD & WONDER' is an illustrative placeholder brand name for the Ricoz Innovation internship development milestone.",

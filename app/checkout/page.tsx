@@ -70,8 +70,11 @@ export default function CheckoutPage() {
           </div>
         </div>
 
-        <div className="p-4 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 text-left">
-          ⚠️ <strong>Mentor Note:</strong> Live Razorpay payment gateway, transactional SMS/email dispatch, and real inventory decrementing are scheduled for Phase 6 after mentor review.
+        <div className="p-4 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 text-left flex items-start gap-2.5">
+          <ShieldAlert className="w-4 h-4 text-amber-700 shrink-0 mt-0.5" />
+          <div>
+            <strong>Mentor Note:</strong> Live Razorpay payment gateway, transactional SMS/email dispatch, and real inventory decrementing are scheduled for Phase 6 after mentor review.
+          </div>
         </div>
 
         <Link

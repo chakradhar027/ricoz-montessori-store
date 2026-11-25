@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useCart } from "@/context/cart-context";
 import { formatPrice } from "@/lib/utils";
-import { X, Trash2, Plus, Minus, ShoppingBag, ArrowRight, Truck } from "lucide-react";
+import { X, Trash2, Plus, Minus, ShoppingBag, ArrowRight, Truck, Sparkles, ShieldCheck } from "lucide-react";
 
 export function CartDrawer() {
   const {
@@ -59,8 +59,9 @@ export function CartDrawer() {
             <div className="flex items-center gap-2 text-xs font-medium text-charcoal-800 mb-1.5">
               <Truck className="w-4 h-4 text-sage-600 shrink-0" />
               {isFreeShipping ? (
-                <span className="text-sage-700 font-semibold">
-                  🎉 Congratulations! You unlocked FREE shipping!
+                <span className="text-sage-700 font-semibold flex items-center gap-1">
+                  <Sparkles className="w-3.5 h-3.5 text-sage-600 shrink-0" />
+                  <span>Congratulations! You unlocked FREE shipping!</span>
                 </span>
               ) : (
                 <span>
@@ -217,8 +218,9 @@ export function CartDrawer() {
                 </Link>
               </div>
 
-              <p className="text-[11px] text-center text-charcoal-900/60 pt-1">
-                🔒 Guaranteed 100% Non-Toxic Solid Wood & Free 7-Day Returns
+              <p className="text-[11px] text-center text-charcoal-900/60 pt-1 flex items-center justify-center gap-1.5">
+                <ShieldCheck className="w-3.5 h-3.5 text-sage-600" />
+                <span>Guaranteed 100% Non-Toxic Solid Wood &amp; Free 7-Day Returns</span>
               </p>
             </div>
           )}

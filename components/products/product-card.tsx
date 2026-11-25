@@ -56,7 +56,7 @@ export function ProductCard({ product }: ProductCardProps) {
         {/* Wishlist Button */}
         <button
           onClick={handleWishlistToggle}
-          className={`absolute top-3 right-3 z-10 p-2 rounded-full backdrop-blur-md transition-all ${
+          className={`absolute top-3 right-3 z-10 p-2 rounded-full backdrop-blur-md transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sage-500 ${
             inWishlist
               ? "bg-white text-terracotta-500 shadow-sm"
               : "bg-white/80 text-charcoal-900/60 hover:text-terracotta-500 hover:bg-white"
@@ -144,12 +144,13 @@ export function ProductCard({ product }: ProductCardProps) {
           ) : (
             <button
               onClick={handleQuickAdd}
-              className={`text-xs font-medium px-3.5 py-2 rounded-full flex items-center gap-1.5 transition-all duration-200 shadow-sm ${
+              className={`text-xs font-medium px-3.5 py-2 rounded-full flex items-center gap-1.5 transition-all duration-200 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sage-500 ${
                 addedRecently
                   ? "bg-sage-600 text-white"
                   : "bg-sage-500 hover:bg-sage-600 text-white"
               }`}
               title="Add to shopping cart"
+              aria-label={`Add ${product.name} to cart`}
             >
               {addedRecently ? (
                 <>

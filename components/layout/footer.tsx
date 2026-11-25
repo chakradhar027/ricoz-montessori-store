@@ -2,7 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { BRAND_CONFIG } from "@/config/brand.config";
 import { AGE_GROUPS, CATEGORIES } from "@/data/categories-and-ages";
-import { Heart, ShieldCheck, Sparkles, Trees, Truck } from "lucide-react";
+import { Heart, ShieldCheck, Sparkles, Trees, Truck, MapPin, Mail, Phone } from "lucide-react";
 
 export function Footer() {
   return (
@@ -46,10 +46,19 @@ export function Footer() {
             <p className="text-sm text-white/70 max-w-sm leading-relaxed">
               {BRAND_CONFIG.shortDescription}
             </p>
-            <div className="text-xs text-white/50 pt-2 space-y-1">
-              <p>📍 {BRAND_CONFIG.contact.location}</p>
-              <p>✉️ {BRAND_CONFIG.contact.email}</p>
-              <p>📞 {BRAND_CONFIG.contact.phone}</p>
+            <div className="text-xs text-white/60 pt-2 space-y-1.5">
+              <p className="flex items-center gap-2">
+                <MapPin className="w-3.5 h-3.5 text-sage-300 shrink-0" />
+                <span>{BRAND_CONFIG.contact.location}</span>
+              </p>
+              <p className="flex items-center gap-2">
+                <Mail className="w-3.5 h-3.5 text-sage-300 shrink-0" />
+                <span>{BRAND_CONFIG.contact.email}</span>
+              </p>
+              <p className="flex items-center gap-2">
+                <Phone className="w-3.5 h-3.5 text-sage-300 shrink-0" />
+                <span>{BRAND_CONFIG.contact.phone}</span>
+              </p>
             </div>
           </div>
 
